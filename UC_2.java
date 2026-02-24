@@ -1,11 +1,40 @@
-public class UC_2 {
+public class OOPSBannerUC2 {
+
     public static void main(String[] args) {
-        System.out.println(" *   *   *   ** ");
-        System.out.println("*    *  *    *  *    *  *     ");
-        System.out.println("*    *  *    *  *    *  *     ");
-        System.out.println("*    *  *   *   **  ");
-        System.out.println("*    *  *       *           * ");
-        System.out.println("*    *  *       *           * ");
-        System.out.println(" *   *       *       ** ");
+
+        // LINE 1
+        System.out.println(
+                "  **  " + "  **  " + " *** " + "  ** "
+        );
+
+        // LINE 2
+        System.out.println(
+                " *     * " + " *     * " + " *      *" + " *       "
+        );
+
+        // LINE 3
+        System.out.println(
+                "*       " + "       " + " *      *" + "        "
+        );
+
+        // LINE 4
+        System.out.println(
+                "*       " + "       " + " *** " + "  **  "
+        );
+
+        // LINE 5
+        System.out.println(
+                "*       " + "       *" + " *       " + "       * "
+        );
+
+        // LINE 6
+        System.out.println(
+                " *     * " + " *     * " + " *       " + "       * "
+        );
+
+        // LINE 7
+        System.out.println(
+                "  **  " + "  **  " + " *       " + " **  "
+        );
     }
 }
